@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Watch All Movies for Free Now!</title>
+  <style>
+    /* Body */
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #ffffff;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      text-align: center;
+    }
+
+    /* Container */
+    .container {
+      max-width: 900px;
+      padding: 50px 30px;
+      border-radius: 15px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    /* Title */
+    h1 {
+      color: #333;
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      animation: slideDown 1s ease-out;
+    }
+
+    /* Button */
+    a.button {
+      display: inline-block;
+      background-color: #e74c3c;
+      color: #fff;
+      text-decoration: none;
+      padding: 18px 40px;
+      border-radius: 12px;
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin-bottom: 30px;
+      transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+    }
+
+    a.button:hover {
+      transform: scale(1.1);
+      box-shadow: 0 8px 20px rgba(231, 76, 60, 0.5);
+      background-color: #c0392b;
+    }
+
+    /* Description */
+    p {
+      color: #555;
+      font-size: 1.05rem;
+      line-height: 1.8;
+      text-align: justify;
+      margin-bottom: 30px;
+      max-height: 400px;
+      overflow-y: auto;
+      padding-right: 10px;
+      animation: fadeInText 2s ease-in;
+    }
+
+    /* Image */
+    .movie-img {
+      width: 100%;
+      max-height: 400px;
+      object-fit: cover;
+      border-radius: 15px;
+      margin-bottom: 30px;
+      animation: fadeIn 1.5s ease-in;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(-20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes slideDown {
+      from {opacity: 0; transform: translateY(-50px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes fadeInText {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    /* Responsive */
+    @media(max-width: 768px) {
+      h1 { font-size: 2rem; }
+      p { font-size: 1rem; }
+      a.button { padding: 15px 30px; font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Title -->
+    <h1>Watch All Movies for Free Now!</h1>
+
+    <!-- Button تحت Title -->
+    <a class="button" id="redirectBtn1" href="https://topcinema.pro/" target="_blank">Go to Site</a>
+    
+    <!-- Description -->
+    <p>
+Welcome to a world of limitless entertainment where movies from every corner of the globe come together in one ultimate destination. This platform was created for true movie lovers — those who appreciate stories that move hearts, ignite imaginations, and connect cultures. Whether you enjoy Hollywood blockbusters, Arabic cinema, Asian dramas, or the magic of anime, here you’ll find everything you’ve ever wanted to watch, all in one convenient place.
+...
+Step into a universe where every click leads to a new adventure, every story opens a new world, and every movie brings people together. This is the future of online entertainment — open, global, and accessible to everyone who loves film.
+    </p>
+
+    <!-- Image -->
+    <img src="https://images.unsplash.com/photo-1616530940355-351fabd9524b?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=735" 
+         alt="Movie Image" 
+         class="movie-img">
+
+    <!-- Button تحت Description + Image -->
+    <a class="button" id="redirectBtn2" href="https://topcinema.pro/" target="_blank">Go to Site</a>
+  </div>
+
+  <script>
+    // لتغيير الرابط بسهولة لاحقاً
+    const btn1 = document.getElementById('redirectBtn1');
+    const btn2 = document.getElementById('redirectBtn2');
+    // مثال لتغيير الرابط لاحقاً:
+    // btn1.href = "https://newlink.com";
+    // btn2.href = "https://newlink.com";
+  </script>
+</body>
+</html>
